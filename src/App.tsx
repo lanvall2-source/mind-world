@@ -285,6 +285,17 @@ export const App: React.FC = () => {
             />
           </div>
         )}
+
+        {/* 하단 법적 고시 푸터 */}
+        <footer className="mt-8 pt-4 pb-2 border-t border-island-border/60 text-center text-[10px] text-island-text-muted space-y-0.5">
+          <p>
+            <strong className="text-island-text font-semibold">서비스 운영사: 트리니티 (Trinity)</strong> | 대표자: 김성우 | 사업자등록번호: 412-11-52425
+          </p>
+          <p>
+            사업장: 서울특별시 광진구 용마산로32길 23, 301호 | 통신판매업 / 전자상거래 | 문의: lanvall2@gmail.com
+          </p>
+          <p>© {new Date().getFullYear()} 트리니티 (마음이 자라는 세계). All rights reserved.</p>
+        </footer>
       </main>
 
       {/* Bottom Sticky Navigation Bar */}
