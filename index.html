@@ -24,26 +24,48 @@
     <meta property="og:title" content="마음이 자라는 세계 | 감정 기록·마음 일기" />
     <meta property="og:description" content="하루 한 줄 마음 일기를 남길 때마다 나만의 작은 세계가 자라나는 힐링 다이어리" />
     <meta property="og:url" content="https://mind-world-khaki.vercel.app/" />
-    <meta property="og:image" content="https://mind-world-khaki.vercel.app/icon.jpg" />
+    <meta property="og:image" content="https://mind-world-khaki.vercel.app/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="마음이 자라는 세계 - 감정 기록·마음 일기" />
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="마음이 자라는 세계" />
     <meta name="twitter:description" content="감정을 기록하며 나만의 힐링 세계를 키우는 마음 일기 웹앱" />
+    <meta name="twitter:image" content="https://mind-world-khaki.vercel.app/og-image.png" />
 
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "WebApplication",
-      "name": "마음이 자라는 세계",
-      "url": "https://mind-world-khaki.vercel.app/",
-      "applicationCategory": "LifestyleApplication",
-      "operatingSystem": "All",
-      "description": "계정별 분리 보관되는 감정 기록 및 마음 성장 다이어리 웹앱",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "KRW"
-      }
+      "@graph": [
+        {
+          "@type": "WebApplication",
+          "name": "마음이 자라는 세계",
+          "url": "https://mind-world-khaki.vercel.app/",
+          "image": "https://mind-world-khaki.vercel.app/og-image.png",
+          "applicationCategory": "LifestyleApplication",
+          "operatingSystem": "All",
+          "description": "계정별 분리 보관되는 감정 기록 및 마음 성장 다이어리 웹앱",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "KRW"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "마음이 자라는 세계에 기록한 감정 일기는 안전하게 보관되나요?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "네, 사용자 계정별로 분리 저장되는 나만의 비밀 다이어리 공간에 안전하게 보관되며, 매일 감정 기록을 남길수록 나만의 작은 세계가 4단계로 성장합니다."
+              }
+            }
+          ]
+        }
+      ]
     }
     </script>
 
@@ -51,7 +73,22 @@
     <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
   </head>
   <body class="bg-[#EFECE3]">
-    <div id="root"></div>
+    <div id="root">
+      <header style="max-width:720px;margin:32px auto 16px;padding:0 20px;font-family:sans-serif;color:#1f2937;">
+        <h1 style="font-size:26px;font-weight:800;margin:0 0 8px;">마음이 자라는 세계 | 감정 기록·마음 일기 &amp; 힐링 성장 다이어리</h1>
+        <p style="font-size:15px;color:#4b5563;line-height:1.6;">오늘의 감정과 마음 일기를 기록하면 나만의 작은 세계가 4단계로 자라납니다. 나만의 비밀 일기와 힐링 산책 세계를 안전하게 보관하세요.</p>
+      </header>
+      <main style="max-width:720px;margin:0 auto 32px;padding:0 20px;font-family:sans-serif;color:#374151;line-height:1.7;">
+        <section>
+          <h2 style="font-size:18px;font-weight:700;margin-bottom:8px;">감정 기록 &amp; 4단계 세계 성장</h2>
+          <ul>
+            <li>하루 한 줄 오늘의 감정 태그와 마음 일기 기록</li>
+            <li>기록이 쌓일수록 변화하는 4단계 힐링 세계 시각화</li>
+            <li>계정별 비공개 일기 보관 및 회고 타임라인</li>
+          </ul>
+        </section>
+      </main>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
